@@ -8,11 +8,11 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "hono": "^4.2.0"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20240405.0",
+    "@cloudflare/workers-types": "^5.20261129.1",
     "typescript": "^5.4.5",
-    "wrangler": "^3.48.0"
+    "wrangler": "^4.169.1"
   }
 }
